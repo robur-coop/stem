@@ -27,4 +27,4 @@ build: [
 ]
 dev-repo: "git+https://github.com/robur-coop/stem.git"
 x-maintenance-intent: [ "(latest)" ]
-available [ os != "macos" & os-family != "windows" ]
+available: os-family != "windows"
